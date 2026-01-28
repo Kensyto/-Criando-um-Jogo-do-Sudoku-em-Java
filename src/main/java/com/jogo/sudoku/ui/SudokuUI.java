@@ -1,9 +1,9 @@
-package com.jules.sudoku.ui;
+package com.jogo.sudoku.ui;
 
-import com.jules.sudoku.model.Board;
-import com.jules.sudoku.model.Space;
-import com.jules.sudoku.service.BoardService;
-import com.jules.sudoku.util.GameConfig;
+import com.jogo.sudoku.model.Board;
+import com.jogo.sudoku.model.Space;
+import com.jogo.sudoku.service.BoardService;
+import com.jogo.sudoku.util.GameConfig;
 
 import javax.swing.*;
 import javax.swing.border.Border;
@@ -18,7 +18,7 @@ public class SudokuUI extends JFrame {
     public SudokuUI() {
         this.boardService = new BoardService(GameConfig.getEasyGame());
 
-        setTitle("Sudoku Game - Jules");
+        setTitle("Sudoku Game - Kensyto");
         setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
         setLayout(new BorderLayout());
 
@@ -146,6 +146,8 @@ public class SudokuUI extends JFrame {
                     3. Cada setor 3x3 deve conter os números de 1 a 9 sem repetição.
 
                     Dica: No nosso jogo, os números em cinza são fixos. Preencha os outros!
+
+                    Criado por: Kensyto
                     """;
             JOptionPane.showMessageDialog(this, msg, "Instruções", JOptionPane.INFORMATION_MESSAGE);
         });
@@ -158,9 +160,4 @@ public class SudokuUI extends JFrame {
         add(buttonPanel, BorderLayout.SOUTH);
     }
 
-    public static void main(String[] args) {
-        SwingUtilities.invokeLater(() -> {
-            new SudokuUI().setVisible(true);
-        });
-    }
 }

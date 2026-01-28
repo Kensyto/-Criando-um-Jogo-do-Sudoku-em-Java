@@ -1,4 +1,4 @@
-package com.jules.sudoku.model;
+package com.jogo.sudoku.model;
 
 public enum GameStatus {
     NON_STARTED("Não iniciado"),

@@ -1,7 +1,7 @@
-package com.jules.sudoku.service;
+package com.jogo.sudoku.service;
 
-import com.jules.sudoku.model.Board;
-import com.jules.sudoku.model.Space;
+import com.jogo.sudoku.model.Board;
+import com.jogo.sudoku.model.Space;
 
 import java.util.ArrayList;
 import java.util.List;

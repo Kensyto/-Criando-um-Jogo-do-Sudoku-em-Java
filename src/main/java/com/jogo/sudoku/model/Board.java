@@ -1,4 +1,4 @@
-package com.jules.sudoku.model;
+package com.jogo.sudoku.model;
 
 import java.util.List;
 

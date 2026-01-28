@@ -1,6 +1,6 @@
-package com.jules.sudoku;
+package com.jogo.sudoku;
 
-import com.jules.sudoku.ui.SudokuUI;
+import com.jogo.sudoku.ui.SudokuUI;
 
 import javax.swing.*;
 

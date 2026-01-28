@@ -1,4 +1,4 @@
-package com.jules.sudoku.util;
+package com.jogo.sudoku.util;
 
 import java.util.HashMap;
 import java.util.Map;
